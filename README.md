@@ -19,6 +19,13 @@ I'm a final-year B.Tech student specializing in Automation and Robotics Engineer
 - **Computer Vision:** OpenCV, YOLO
 - **Automation:** PLC, Industrial Automation
 - **Tools:** Git, GitHub, VS Code, Linux
+- ### 🛠️ Languages and Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,raspberrypi,opencv,linux,git,github,vscode" />
+</p>
+
+
 
 ### Featured Projects
 - Intelligent Automated Barricade System
@@ -28,6 +35,13 @@ I'm a final-year B.Tech student specializing in Automation and Robotics Engineer
 
 ### Areas of Interest
 Robotics | Embedded Systems | Computer Vision | Industrial Automation | Autonomous Systems
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yashraj4755&show_icons=true&theme=default&hide_border=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashraj4755&layout=compact&theme=default&hide_border=true" height="160" />
+</p>
 
 
 ---
