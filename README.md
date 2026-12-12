@@ -29,9 +29,6 @@ I'm a final-year B.Tech student specializing in Automation and Robotics Engineer
 ### Areas of Interest
 Robotics | Embedded Systems | Computer Vision | Industrial Automation | Autonomous Systems
 
-### Connect With Me
-- GitHub: [yashraj4755](https://github.com/yashraj4755)
-- LinkedIn: Add your LinkedIn profile here
 
 ---
 
